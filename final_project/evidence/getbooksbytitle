@@ -1,0 +1,13 @@
+COMMAND: curl.exe -i -sS http://127.0.0.1:5000/title/Pride%20and%20Prejudice
+
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 73
+ETag: W/"49-VSKkDPoL6304TIGraTT9HEWi2wI"
+Date: Sun, 06 Dec 2026 20:18:27 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"8":{"author":"Jane Austen","title":"Pride and Prejudice","reviews":{}}}
+CURL_EXIT_CODE: 0

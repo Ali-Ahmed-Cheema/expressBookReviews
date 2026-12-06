@@ -1,0 +1,13 @@
+COMMAND: curl.exe -i -sS -X POST -H "Content-Type: application/json" --data-binary @evidence\inputs\register.json http://127.0.0.1:5000/register
+
+HTTP/1.1 201 Created
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 42
+ETag: W/"2a-ovxr6csIOTqgxTX3JozAYJa4Uh4"
+Date: Sun, 06 Dec 2026 20:18:27 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"message":"User successfully registered"}
+CURL_EXIT_CODE: 0

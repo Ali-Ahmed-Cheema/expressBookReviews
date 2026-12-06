@@ -1,0 +1,55 @@
+COMMAND: curl.exe -i -sS -X PUT -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InNraWxscy1yZWFkZXIiLCJpYXQiOjE3OTY1ODgzMDgsImV4cCI6MTc5NjU5MTkwOH0.WhHdSttnn0ld6XKfTbu3NO1igi55GsZWMx-yIFpT6zI" --data-binary @evidence\inputs\add-review.json http://127.0.0.1:5000/customer/auth/review/1
+
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 71
+ETag: W/"47-Ddgr5tfuXlrruPLPhmsTYeyj0NE"
+Date: Sun, 06 Dec 2026 20:18:28 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"message":"Review saved","review":{"skills-reader":"Evidence review"}}
+CURL_EXIT_CODE: 0
+
+COMMAND: curl.exe -i -sS http://127.0.0.1:5000/review/1
+
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 35
+ETag: W/"23-9/n0OyuTY1x3jnJ+6xphuwCPlXA"
+Date: Sun, 06 Dec 2026 20:18:28 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"skills-reader":"Evidence review"}
+CURL_EXIT_CODE: 0
+
+COMMAND: curl.exe -i -sS -X PUT -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InNraWxscy1yZWFkZXIiLCJpYXQiOjE3OTY1ODgzMDgsImV4cCI6MTc5NjU5MTkwOH0.WhHdSttnn0ld6XKfTbu3NO1igi55GsZWMx-yIFpT6zI" --data-binary @evidence\inputs\update-review.json http://127.0.0.1:5000/customer/auth/review/1
+
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 79
+ETag: W/"4f-wHqe+dDiQut+eyR+acRwRm2cumg"
+Date: Sun, 06 Dec 2026 20:18:28 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"message":"Review saved","review":{"skills-reader":"Updated evidence review"}}
+CURL_EXIT_CODE: 0
+
+COMMAND: curl.exe -i -sS http://127.0.0.1:5000/review/1
+
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 43
+ETag: W/"2b-nsx9s7tDR4c+uxqHGxxescthcWc"
+Date: Sun, 06 Dec 2026 20:18:28 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"skills-reader":"Updated evidence review"}
+CURL_EXIT_CODE: 0

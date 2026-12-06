@@ -1,0 +1,27 @@
+COMMAND: curl.exe -i -sS -X DELETE -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InNraWxscy1yZWFkZXIiLCJpYXQiOjE3OTY1ODgzMDgsImV4cCI6MTc5NjU5MTkwOH0.WhHdSttnn0ld6XKfTbu3NO1igi55GsZWMx-yIFpT6zI" http://127.0.0.1:5000/customer/auth/review/1
+
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 28
+ETag: W/"1c-sNOWqleTVcO3jqTdL0P9nstNTjU"
+Date: Sun, 06 Dec 2026 20:18:28 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"message":"Review deleted"}
+CURL_EXIT_CODE: 0
+
+COMMAND: curl.exe -i -sS http://127.0.0.1:5000/review/1
+
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 2
+ETag: W/"2-vyGp6PvFo4RvsFtPoIWeCReyIC8"
+Date: Sun, 06 Dec 2026 20:18:28 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{}
+CURL_EXIT_CODE: 0

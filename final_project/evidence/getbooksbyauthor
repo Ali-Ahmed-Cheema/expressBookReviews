@@ -1,0 +1,13 @@
+COMMAND: curl.exe -i -sS http://127.0.0.1:5000/author/Chinua%20Achebe
+
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 73
+ETag: W/"49-P501WqTuooqD3thCho3ZNCQbPKk"
+Date: Sun, 06 Dec 2026 20:18:27 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"1":{"author":"Chinua Achebe","title":"Things Fall Apart","reviews":{}}}
+CURL_EXIT_CODE: 0

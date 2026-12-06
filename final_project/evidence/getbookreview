@@ -1,0 +1,13 @@
+COMMAND: curl.exe -i -sS http://127.0.0.1:5000/review/1
+
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 2
+ETag: W/"2-vyGp6PvFo4RvsFtPoIWeCReyIC8"
+Date: Sun, 06 Dec 2026 20:18:27 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{}
+CURL_EXIT_CODE: 0
